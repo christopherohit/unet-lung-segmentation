@@ -14,16 +14,21 @@ CT lung segmentation data preprocessing, synchronized Keras augmentation/batch g
 
 ---
 
-## Award & Publication
+## Quantitative Results, Award & Publication
 
-- **Best Paper Award — S.O.M.E.T Conference 2022**: Improved Attention U-Net model for COVID-19 lesion segmentation on chest CT imaging achieving `99.61%` accuracy and `80.43%` precision.
-- **Paper**: *"Segmentation on Chest CT Imaging in COVID-19 Based on the Improvement Attention U-Net Model"*, *SOMET 2022 (IOS Press FAIA Vol. 355)*, pp. 596–606 · [DOI: 10.3233/FAIA220288](https://doi.org/10.3233/FAIA220288)
+| Metric / Recognition | Result |
+| :--- | :--- |
+| **Recognition** | **Best Paper Award — S.O.M.E.T Conference 2022** |
+| **Segmentation Accuracy** | **`99.61%`** on COVID-19 chest CT lesion segmentation |
+| **Precision** | **`80.43%`** |
+| **Architecture** | Improved Attention U-Net (`256×256` normalized grayscale CT + binary lesion masks) |
+| **Publication** | *SOMET 2022* (IOS Press FAIA Vol. 355, pp. 596–606) · [DOI: 10.3233/FAIA220288](https://doi.org/10.3233/FAIA220288) |
 
 ```bibtex
-@inproceedings{huynh2022segmentation,
-  title={Segmentation on Chest CT Imaging in COVID-19 Based on the Improvement Attention U-Net Model},
-  author={Huynh, Nhan and others},
-  booktitle={New Trends in Intelligent Software Methodologies, Tools and Techniques (SOMET 2022)},
+@inproceedings{tran2022segmentation,
+  title={Segmentation on Chest CT Imaging in COVID-19 Based on the Improved Attention U-Net Model},
+  author={Tran, Nguyen N. D. and Nguyen, Hien D. and Huynh, Nhan T. and Tran, Nha P. and Nguyen, Linh V.},
+  booktitle={New Trends in Intelligent Software Methodologies, Tools and Techniques (SoMeT 2022)},
   series={Frontiers in Artificial Intelligence and Applications},
   volume={355},
   pages={596--606},
